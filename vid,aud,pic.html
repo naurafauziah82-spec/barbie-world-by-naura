@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeri Barbie Aesthetic</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to right, #fce4ec, #f8bbd0);
+      color: #880e4f;
+      text-align: center;
+    }
+    
+    header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  background: rgba(255, 192, 203, 0.9);
+  padding: 10px 20px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #800040;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+      header .logo {
+      height: 40px;
+      vertical-align: middle;
+      margin-right: 10px;
+}
+    
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #ffb6c1;
+      padding: 10px;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 16px;
+      border-radius: 20px;
+      background-color: #ff69b4;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: white;
+      color: #ff69b4;
+      border: 2px solid #ff69b4;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 80vh;
+      padding: 20px;
+    }
+
+    .container {
+      background: rgba(255, 240, 250, 0.95);
+      padding: 40px 30px;
+      border-radius: 30px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+      text-align: center;
+      max-width: 550px;
+      width: 100%;
+      border: 4px dashed #ff9ec9;
+    }
+    h1 {
+      font-size: 40px;
+      font-family: 'Great Vibes', cursive;
+      color: #c2185b;
+      text-shadow: 2px 2px #fff0f5;
+    }
+
+    h2, h3 {
+      color: #ad1457;
+      margin-bottom: 5px;
+    }
+
+    .galeri {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+      justify-items: center;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .galeri img {
+      width: 160px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(255, 105, 180, 0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .galeri img:hover {
+      transform: scale(1.05);
+    }
+
+    video, audio {
+      margin: 20px auto;
+      display: block;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(233, 30, 99, 0.3);
+    }
+
+    button {
+      background-color: #f48fb1;
+      border: none;
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ec407a;
+    }
+    footer {
+      background-color: rgba(255, 192, 203, 0.9);
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #800040;
+    }
+     /* Responsif untuk HP */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 32px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      button {
+        width: 100%;
+      }
+      header .logo {
+    height: 30px;
+  }
+
+  header {
+    font-size: 22px;
+    gap: 6px;
+  }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <img src="barbie.jpg" alt="Logo Barbie" class="logo">
+    ✨ Web Princess ✨
+  </header>
+
+  <nav>
+    <a href="index.html">🏰 Biodata</a>
+    <a href="tabel&form.html">📊 Tabel</a>
+    <a href="vid,aud,pic.html">🎀 Album</a>
+  </nav>
+  <h1>💖 Galeri</h1>
+
+  <div class="galeri">
+    <div>
+      <img src="kelinci imut.jpg" alt="kelinci imut">
+      <h3>Kelinci Pinky</h3>
+    </div>
+    <div>
+      <img src="marsha.jpg" alt="marsha">
+      <h3>Marsha Lucu</h3>
+    </div>
+    <div>
+      <img src="naspad mantul.jpg" alt="nasi padang mantul">
+      <h3>Nasi Padang Mantul 🍛</h3>
+    </div>
+    <div>
+      <img src="barbie (2).jpg" alt="barbie">
+      <h3>Barbie</h3>
+    </div>
+  </div>
+
+  <h1>🎬 Video Barbie </h1>
+  <video width="300" controls>
+    <source src="barbieee.mp4" type="video/mp4">
+    Browser kamu tidak mendukung video.
+  </video>
+
+  <h1>🎵 Lagu Favorit</h1>
+  <h2>Rahasia Hati - Element</h2>
+  <audio controls>
+    <source src="Rahasia Hati.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <h2>Barbie Song - Here I Am</h2>
+  <audio controls>
+    <source src="barbie song.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio.
+  </audio>
+
+  <br>
+  <button onclick="location.href='index.html'">← Kembali ke Biodata</button>
+  <button onclick="location.href='tabel&form.html'">← Halaman Sebelumnya</button>
+  
+  <footer id="footer">
+    Dibuat dengan cinta oleh Naura Fauziah ✨ | XI RPL A © 2025
+  </footer>
+
+</body>
+</html>

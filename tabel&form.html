@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>TABEL DAN FORM</title>
+  <style>
+    body {
+      background-image: url('castle.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      font-family: 'Comic Sans MS', cursive;
+      color: #a50046;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  background: rgba(255, 192, 203, 0.9);
+  padding: 10px 20px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #800040;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+      header .logo {
+      height: 40px;
+      vertical-align: middle;
+      margin-right: 10px;
+}
+    
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background-color: #ffb6c1;
+      padding: 10px;
+      gap: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 16px;
+      border-radius: 20px;
+      background-color: #ff69b4;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: white;
+      color: #ff69b4;
+      border: 2px solid #ff69b4;
+    }
+
+    h1 {
+      animation: popUp 1s ease-in-out;
+      font-size: 42px;
+      margin-top: 30px;
+      color: #dd0060;
+      text-shadow: 2px 2px #fff0f5;
+    }
+
+    @keyframes popUp {
+      from { transform: scale(0); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 85%;
+      background: linear-gradient(145deg, #ffe0ec, #fff4fa);
+      box-shadow: 0 4px 15px rgba(255, 192, 203, 0.6);
+      border-radius: 12px;
+    }
+
+    th, td {
+      padding: 14px;
+      border: 1px solid #f6aacb;
+      font-size: 18px;
+    }
+
+    th {
+      background-color: #ffdaec;
+      color: #a50046;
+    }
+
+    td {
+      background-color: #fff6fa;
+    }
+
+    form {
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.85);
+      padding: 25px 30px;
+      width: 60%;
+      max-width: 450px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px rgba(255, 182, 193, 0.6);
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+      color: #d6336c;
+      text-align: left;
+    }
+
+    input[type="text"] {
+      width: calc(100% - 20px);
+      padding: 10px;
+      border: 2px solid #ff99cc;
+      border-radius: 8px;
+      margin-top: 5px;
+      font-size: 16px;
+      background-color: #fff0f5;
+    }
+
+    input[type="submit"] {
+      margin-top: 20px;
+      padding: 10px 25px;
+      background-color: #ff99cc;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #d6336c;
+    }
+
+    button {
+      margin: 10px;
+      padding: 10px 22px;
+      background-color: #ffc2d1;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: #f06292;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    #music-control {
+      margin: 30px auto;
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      background: radial-gradient(circle, #fff 20%, transparent 70%);
+      border-radius: 50%;
+      animation: twinkle 2s infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.5); }
+    }
+
+    /* Popup lucu */
+    #popup {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(255, 192, 203, 0.4);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+    }
+
+    .popup-box {
+      background-color: #fff0f5;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px #ff99cc;
+      text-align: center;
+      max-width: 300px;
+      animation: popUp 0.5s ease-in-out;
+    }
+
+    .popup-box p {
+      font-size: 18px;
+      color: #a50046;
+      margin-bottom: 20px;
+    }
+
+    .popup-box button {
+      padding: 8px 20px;
+      font-size: 16px;
+      background-color: #ff99cc;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .popup-box button:hover {
+      background-color: #d6336c;
+    }
+    footer {
+      background-color: rgba(255, 192, 203, 0.9);
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #800040;
+    }
+     /* Responsif untuk HP */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 32px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      button {
+        width: 100%;
+      }
+      header .logo {
+    height: 30px;
+  }
+
+  header {
+    font-size: 22px;
+    gap: 6px;
+  }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="barbie.jpg" alt="Logo Barbie" class="logo">
+    ✨ Web Princess ✨
+  </header>
+
+  <nav>
+    <a href="index.html">🏰 Biodata</a>
+    <a href="tabel&form.html">📊 Tabel</a>
+    <a href="vid,aud,pic.html">🎀 Album</a>
+  </nav>
+  <h1>Daftar Aktor Korea Favorit 💕</h1>
+
+  <table>
+    <tr><th>Nama</th><th>NISN</th><th>Kelas</th></tr>
+    <tr><td>Kim Min Kyu</td><td>007236726186</td><td>12 RPL A</td></tr>
+    <tr><td>Choo Young Woo</td><td>0083476237467</td><td>12 TKJ B</td></tr>
+    <tr><td>Byeon Woo Seok</td><td>0078747283513</td><td>11 TEI C</td></tr>
+  </table>
+
+  <form>
+    <label for="fname">Nama</label>
+    <input type="text" id="fname" name="fname">
+
+    <label for="nisn">NISN</label>
+    <input type="text" id="nisn" name="nisn">
+
+    <label for="kelas">Kelas</label>
+    <input type="text" id="kelas" name="kelas">
+
+    <input type="submit" value="Simpan">
+  </form>
+
+  <button onclick="location.href='vid,aud,pic.html'">Lihat Galeri</button>
+  <button onclick="location.href='index.html'">Kembali ke halaman biodata</button>
+
+
+  <div id="music-control">
+    <audio id="bg-music" autoplay loop>
+      <source src="swanlake.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung audio.
+    </audio>
+    <button onclick="toggleMusic()">Play / Pause Lagu</button>
+  </div>
+
+  <footer id="footer">
+    Dibuat dengan cinta oleh Naura Fauziah ✨ | XI RPL A © 2025
+  </footer>
+
+  <!-- Popup -->
+  <div id="popup">
+    <div class="popup-box">
+      <p>🎉 Data kamu berhasil disimpan!</p>
+      <button onclick="closePopup()">Tutup</button>
+    </div>
+  </div>
+
+  <script>
+    function toggleMusic() {
+      const music = document.getElementById("bg-music");
+      music.paused ? music.play() : music.pause();
+    }
+
+    // Efek sparkle bintang-bintang
+    for (let i = 0; i < 30; i++) {
+      const sparkle = document.createElement('div');
+      sparkle.classList.add('sparkle');
+      sparkle.style.top = `${Math.random() * 100}vh`;
+      sparkle.style.left = `${Math.random() * 100}vw`;
+      sparkle.style.animationDuration = `${1 + Math.random() * 2}s`;
+      document.body.appendChild(sparkle);
+    }
+
+    // Popup logic
+    const form = document.querySelector("form");
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // Mencegah reload halaman
+      document.getElementById("popup").style.display = "flex";
+    });
+
+    function closePopup() {
+      document.getElementById("popup").style.display = "none";
+      document.querySelector("form").reset();
+    }
+  </script>
+
+</body>
+</html>
